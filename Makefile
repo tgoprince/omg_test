@@ -27,4 +27,5 @@ pdfnamebase = ${specacro}_${version}
 doc := Specification
 all: spec
 .PHONY: all 
+
 include ./mdsa-omg-core/_core.mk
